@@ -1,13 +1,13 @@
 {
   "name": "Rhajesh Match",
   "short_name": "Rhajesh Match",
-  "description": "Kuis matematika interaktif bergaya manga untuk belajar Aljabar Fungsi, Komposisi, Invers, dan Geometri Lingkaran.",
+  "description": "Kuis matematika interaktif bergaya manga: Fungsi, Komposisi, Invers, dan Geometri Lingkaran.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
   "background_color": "#f6f1e3",
   "theme_color": "#111111",
+  "lang": "id",
   "icons": [
     {
       "src": "icon.svg",
